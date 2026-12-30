@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA BOUTIQUE — Contemporary Tailoring &amp; Quiet Luxury</title>
+  <meta name="description" content="AURA BOUTIQUE presents architectural outerwear, luminous mulberry silk, and timeless wardrobe essentials crafted from natural fibers." />
+  <link rel="icon" type="image/svg+xml" href="./assets/images/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/pages/home.css" />
+</head>
+<body data-base-path="./">
+  <div class="announcement-bar">
+    Complimentary express shipping on orders over $450 · Autumn Tailoring Edit now live
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div style="display:flex; align-items:center;">
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="15" y2="17" />
+          </svg>
+        </button>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="site-nav__link" href="./pages/shop.html">Shop</a>
+          <a class="site-nav__link" href="./pages/collections.html">Collections</a>
+          <a class="site-nav__link" href="./pages/about.html">About</a>
+          <a class="site-nav__link" href="./pages/contact.html">Contact</a>
+        </nav>
+      </div>
+
+      <a class="site-brand" href="./index.html" aria-label="Aura Boutique Home">
+        <span class="site-brand__wordmark">Aura</span>
+        <span class="site-brand__sub">Boutique</span>
+      </a>
+
+      <div class="header-actions">
+        <button class="header-action-btn" type="button" data-open-search aria-label="Search catalog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.2" y2="16.2" />
+          </svg>
+          <span class="header-action-btn__label">Search</span>
+        </button>
+        <button class="header-action-btn" type="button" data-open-cart aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M6 8h12l1 12H5L6 8z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="header-action-btn__label">Bag</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Campaign -->
+    <section class="hero">
+      <div class="hero__media">
+        <img src="./assets/images/hero/hero-main.jpg" alt="Woman wearing an architectural ivory wool coat in a sunlit minimalist atelier" />
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__content">
+        <span class="eyebrow hero__eyebrow">Autumn / Winter Edition</span>
+        <h1 class="hero__title">Quiet Form,<br />Enduring Presence</h1>
+        <p class="hero__subtitle">
+          Architectural outerwear, luminous mulberry silk, and tactile knitwear tailored in small runs from traceable natural fibers.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="./pages/shop.html">Shop New Arrivals</a>
+          <a class="btn btn--ghost-light" href="./pages/collections.html">View Lookbook</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Promises -->
+    <section class="values-strip" aria-label="Atelier guarantees">
+      <div class="container values-strip__grid">
+        <div class="value-item">
+          <span class="value-item__title">Natural Fibers</span>
+          <span class="value-item__desc">Cashmere, merino &amp; 22-momme silk</span>
+        </div>
+        <div class="value-item">
+          <span class="value-item__title">Small-Batch Craft</span>
+          <span class="value-item__desc">Partnered with family-owned ateliers</span>
+        </div>
+        <div class="value-item">
+          <span class="value-item__title">Complimentary Shipping</span>
+          <span class="value-item__desc">Express delivery on orders over $450</span>
+        </div>
+        <div class="value-item">
+          <span class="value-item__title">30-Day Returns</span>
+          <span class="value-item__desc">Effortless exchanges &amp; garment care</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Pieces -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Signature Edit</span>
+            <h2>Featured Silhouettes</h2>
+          </div>
+          <a class="text-link" href="./pages/shop.html">View All Pieces</a>
+        </div>
+        <div class="grid-4" id="featured-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Seasonal Collections -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Curated Chapters</span>
+            <h2>Explore the Collections</h2>
+            <p class="lead">Three distinct silhouettes composed to live together inside a considered modern wardrobe.</p>
+          </div>
+        </div>
+        <div class="grid-3" id="home-collections-grid"></div>
+      </div>
+    </section>
+
+    <!-- Atelier Story Split -->
+    <section class="section">
+      <div class="container story-split reveal">
+        <div class="story-split__media">
+          <img src="./assets/images/collections/about-atelier.jpg" alt="Sunlit Aura Boutique design atelier table with linen drapes and tailoring shears" loading="lazy" />
+        </div>
+        <div class="story-split__content">
+          <span class="eyebrow">The Atelier</span>
+          <h2 class="story-split__quote">“Luxury is not excess; it is the quiet confidence of proportion, fabric, and time.”</h2>
+          <p class="story-split__body">
+            Every Aura garment begins as a study in drape and longevity. Working alongside heritage weavers in Biella, Florence, and Arequipa, we design pieces meant to be worn across seasons and passed forward intact.
+          </p>
+          <a class="btn btn--outline" href="./pages/about.html">Discover Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Quote -->
+    <section class="section section--dark">
+      <div class="container quote-band reveal">
+        <span class="eyebrow" style="color: var(--color-accent-soft);">Private Journal</span>
+        <p class="quote-band__text">
+          “An extraordinary study in restraint—every seam, lapel, and shade of sand feels calmly inevitable.”
+        </p>
+        <span class="quote-band__cite">Elena Moreau · Fashion Director, Atelier Review</span>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section section--alt">
+      <div class="container newsletter-box reveal">
+        <span class="eyebrow">The Private List</span>
+        <h2>First Access to Seasonal Releases</h2>
+        <p class="text-muted">Receive invitations to atelier appointments, private archive previews, and notes on new fabric arrivals.</p>
+        <form class="newsletter-form" data-newsletter-form>
+          <label class="sr-only" for="home-newsletter-email">Email address</label>
+          <input id="home-newsletter-email" type="email" placeholder="Enter your email address" required />
+          <button class="btn btn--primary" type="submit">Join List</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Aura</p>
+          <p class="footer-copy">
+            Contemporary tailoring and quiet essentials crafted with family-owned mills across Italy, Scotland, and Peru.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="./pages/shop.html">All Pieces</a></li>
+            <li><a href="./pages/collections.html">Collections</a></li>
+            <li><a href="./pages/shop.html?category=Outerwear">Outerwear</a></li>
+            <li><a href="./pages/shop.html?category=Accessories">Accessories</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">House</h3>
+          <ul class="footer-links">
+            <li><a href="./pages/about.html">Our Story</a></li>
+            <li><a href="./pages/contact.html">Contact &amp; Flagship</a></li>
+            <li><a href="./pages/contact.html#faq">Shipping &amp; Returns</a></li>
+            <li><a href="./pages/contact.html#faq">Care Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Newsletter</h3>
+          <p class="footer-copy">Occasional dispatches on new silhouettes and private showroom events.</p>
+          <form class="footer-newsletter" data-newsletter-form>
+            <label class="sr-only" for="footer-email">Email address</label>
+            <input id="footer-email" type="email" placeholder="Email address" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AURA BOUTIQUE. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Instagram</a>
+          <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Pinterest</a>
+          <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to Top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Backdrop, Mobile Nav, Search, Cart Drawer & Order Modal -->
+  <div class="backdrop" id="site-backdrop"></div>
+
+  <aside class="mobile-nav" id="mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+    <div>
+      <div class="mobile-nav__header">
+        <span class="font-display" style="font-size:1.5rem; letter-spacing:0.24em; text-transform:uppercase;">Aura</span>
+        <button class="icon-btn" type="button" data-close-overlay aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav__links">
+        <a class="mobile-nav__link is-active" href="./index.html">Home <span>→</span></a>
+        <a class="mobile-nav__link" href="./pages/shop.html">Shop <span>→</span></a>
+        <a class="mobile-nav__link" href="./pages/collections.html">Collections <span>→</span></a>
+        <a class="mobile-nav__link" href="./pages/about.html">About <span>→</span></a>
+        <a class="mobile-nav__link" href="./pages/contact.html">Contact <span>→</span></a>
+      </nav>
+    </div>
+    <p class="mobile-nav__footer">42 Rue Saint-Honoré · New York · London</p>
+  </aside>
+
+  <div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog" aria-label="Search boutique">
+    <div class="container">
+      <div class="search-overlay__bar">
+        <input class="search-overlay__input" id="search-input" type="search" placeholder="Search coats, silk dresses, leather bags..." aria-label="Search products" />
+        <button class="icon-btn" type="button" data-close-overlay aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="search-overlay__results" id="search-results"></div>
+    </div>
+  </div>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Your Bag (<span data-cart-count>0</span>)</h2>
+      <button class="icon-btn" type="button" data-close-overlay aria-label="Close bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <div class="cart-shipping">
+      <p class="cart-shipping__text" id="cart-shipping-text">Complimentary express shipping on orders over $450.</p>
+      <div class="cart-shipping__track"><div class="cart-shipping__fill" id="cart-shipping-fill"></div></div>
+    </div>
+    <div class="cart-drawer__body" id="cart-drawer-body"></div>
+    <div class="cart-drawer__footer" id="cart-drawer-footer" hidden>
+      <div class="cart-subtotal">
+        <span class="cart-subtotal__label">Subtotal</span>
+        <span class="cart-subtotal__value" id="cart-subtotal">$0</span>
+      </div>
+      <button class="btn btn--primary btn--full" id="cart-checkout-btn" type="button">Proceed to Checkout</button>
+      <p class="cart-drawer__note">Taxes &amp; express delivery options calculated at checkout.</p>
+    </div>
+  </aside>
+
+  <div class="modal" id="checkout-modal" aria-hidden="true" role="dialog" aria-labelledby="checkout-modal-title">
+    <div class="modal__dialog">
+      <div class="modal__icon" aria-hidden="true">✓</div>
+      <h2 class="modal__title" id="checkout-modal-title">Order Reserved</h2>
+      <p class="modal__text">
+        Thank you for shopping with AURA BOUTIQUE. Reference <strong id="checkout-order-ref">AUR-000000</strong> has been prepared in this demo storefront.<br />
+        <span id="checkout-order-summary"></span>
+      </p>
+      <button class="btn btn--primary btn--full" type="button" data-close-overlay>Continue Exploring</button>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
+
